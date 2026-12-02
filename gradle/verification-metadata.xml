@@ -10,8 +10,8 @@
       </trusted-artifacts>
    </configuration>
    <components>
-      <component group="dev.codeblvd" name="elevator-grader-cpp" version="0.1.0">
-         <artifact name="elevator-grader-cpp-0.1.0-linuxx86-64.zip"><sha256 value="547bc5461940529882afad5db660390db92b4261e4fe5e6877270929cf308fe7"/></artifact>
+      <component group="dev.codeblvd" name="elevator-grader-cpp" version="0.1.1">
+         <artifact name="elevator-grader-cpp-0.1.1-linuxx86-64.zip"><sha256 value="269c969512ed1455e242c13f5331bba6e7205be401dfb1c2d11b5b613cd52513"/></artifact>
       </component>
    </components>
 </verification-metadata>
