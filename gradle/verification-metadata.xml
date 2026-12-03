@@ -12,6 +12,7 @@
    <components>
       <component group="dev.codeblvd" name="elevator-grader-cpp" version="0.1.1">
          <artifact name="elevator-grader-cpp-0.1.1-linuxx86-64.zip"><sha256 value="269c969512ed1455e242c13f5331bba6e7205be401dfb1c2d11b5b613cd52513"/></artifact>
+         <artifact name="elevator-grader-cpp-0.1.1-linuxarm64.zip"><sha256 value="d6953199b6ed586bbb5e6a4fce536526286676a245b850c9f002f4e87a3f0704"/></artifact>
       </component>
    </components>
 </verification-metadata>
