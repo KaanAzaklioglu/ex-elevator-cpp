@@ -6,6 +6,19 @@ Elevator CAD: Codeblvd Elevator (self-made), CC BY 4.0 (creativecommons.org/lice
 
 Make a simulated elevator carriage climb to a goal height and hold it there. You write the control code in `Elevator::ReachGoal`; a hidden grader drives it through several situations and gives you a score out of 100.
 
+## The real game
+
+The replay CAD is a two-stage cascade elevator from FRC 2025 REEFSCAPE. It carries a Coral (a white PVC pipe, 4.5 in across and 11.875 in long) and stands in front of one Reef branch post. The inner stage rides at half the carriage height, as the rigging of a real cascade forces.
+
+| Named height | Goal | What it reaches on the CAD |
+| ------------ | ---- | -------------------------- |
+| L1 | about 0.15 m | the trough, 18 in above the carpet |
+| L2 | about 0.50 m | the branch tip at 31.875 in |
+| L3 | about 0.90 m | the branch tip at 47.625 in |
+| L4 | 1.20 m, the top of the legal range | just under the 72 in tip: a real robot tips the Coral up for the last part |
+
+The grader picks its own goals. The names are only for you.
+
 ## What is in this project
 
 | Path | What it is |
